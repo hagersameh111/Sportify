@@ -35,16 +35,32 @@ export default function Marketplace() {
         subtitle={`${items.length} products · Total revenue $${items.reduce((n, p) => n + revenue(p), 0).toLocaleString()}`}
         actions={<Link to="/admin/marketplace/new"><Button variant="accent">+ Add Product</Button></Link>} />
 
-      <h2 className="mb-3 flex items-center gap-2 text-sm font-bold"><Star size={14} className="text-accent" /> Featured Products</h2>
+      <h2 className="mb-3 flex items-center gap-2 text-base font-semibold">
+        <Star size={16} className="text-accent" /> Featured Products
+      </h2>
       <div className="mb-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {featured.map((p) => (
-          <Link key={p.id} to={`/admin/marketplace/${p.id}`} className="relative flex min-h-44 items-center justify-between gap-3 overflow-hidden rounded-card bg-dark p-5 text-dark-fg">
-            <span className="absolute right-3 top-3 grid h-7 w-7 place-items-center rounded bg-surface text-accent"><Star size={14} className="fill-current" /></span>
-            <div className="max-w-[50%]">
-              <p className="font-bold">{p.name}</p><p className="text-[11px] text-dark-fg/70">{p.gender}</p>
-              <p className="my-2 line-clamp-3 text-[10px] text-dark-fg/60">{p.shortDesc}</p><p className="font-bold">${p.price}</p>
+          <Link
+            key={p.id}
+            to={`/admin/marketplace/${p.id}`}
+            className="relative flex h-44 overflow-hidden rounded-card bg-primary text-primary-fg"
+          >
+            <span className="absolute right-3 top-3 z-10 grid h-8 w-8 place-items-center rounded-control bg-surface text-accent">
+              <Star size={16} className="fill-current" />
+            </span>
+
+            <div className="flex w-[52%] flex-col justify-center p-5">
+              <p className="font-bold">{p.name}</p>
+              <p className="text-xs font-medium">{p.gender}</p>
+              <p className="my-2 line-clamp-4 text-[10px] leading-snug text-primary-fg/70">{p.shortDesc}</p>
+              <p className="text-lg font-bold">${p.price}</p>
             </div>
-            <Thumb p={p} className="h-32 w-32" />
+
+            <div className="flex flex-1 items-center justify-center py-3 pr-4">
+              {p.image
+                ? <img src={p.image} alt={p.name} className="h-full w-full object-contain" />
+                : <Shirt size={72} className="text-primary-fg/30" />}
+            </div>
           </Link>
         ))}
       </div>

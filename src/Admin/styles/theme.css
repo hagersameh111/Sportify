@@ -6,10 +6,11 @@
    ============================================================ */
 :root {
   /* Brand palette */
-  --c-primary: #2f1673;      --c-primary-fg: #ffffff;
+  --c-primary: #220760;      --c-primary-fg: #ffffff;
   --c-secondary: #c737e4;    --c-secondary-fg: #ffffff;
   --c-tertiary: #1f63f3;     --c-tertiary-fg: #ffffff;
   --c-highlight: #f0a5ff;    --c-highlight-fg: #261755;
+  --c-quaternary:#6125EB;    --c-quaternary-fg: #ffffff;
 
   /* accent = links, required stars, progress, small highlights */
   --c-accent: var(--c-secondary);  --c-accent-fg: var(--c-secondary-fg);

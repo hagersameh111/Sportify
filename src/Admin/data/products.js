@@ -29,7 +29,7 @@ const base = {
   weight: "180g", price: 89, compareAt: 110, shippingTo: "Abu Dhabi", shippingFee: 0, status: "Active", visible: true, featured: false,
   shortDesc: "Official team jersey, moisture-wicking fabric.",
   fullDesc: "Official ADRT team jersey crafted from premium moisture-wicking fabric. Engineered for performance running in hot climates.",
-  tags: ["running", "jersey", "official", "team", "performance"], image: null, colors: [NAVY, RED, WHITE], reviews,
+  tags: ["running", "jersey", "official", "team", "performance"], image: "/mock-running-shirt.png", colors: [NAVY, RED, WHITE], reviews,
 };
 
 export const products = [
@@ -40,7 +40,7 @@ export const products = [
     sizes: [sz("XS", "18″", "27″", [10, 10, 10], 80), sz("S", "19″", "28″", [20, 10, 10], 90), sz("M", "20″", "28.5″", [20, 15, 3], 100), sz("L", "21″", "29″", [0, 0, 0], 70)] },
   { ...base, id: 3, name: "ADRT Singlet", sku: "ADRT-SNG-003", featured: true,
     sizes: [sz("XS", "17″", "26″", [20, 10, 10], 40), sz("S", "18″", "27″", [30, 20, 10], 60), sz("M", "19″", "27.5″", [20, 10, 20], 60), sz("L", "20″", "28″", [10, 0, 0], 40)] },
-  { ...base, id: 4, name: "ADRT Bag", sku: "ADRT-BAG-004", category: "Accessories", gender: "Accessories", status: "Out of stock", colors: [RED],
+  { ...base, id: 4, name: "ADRT Bag", sku: "ADRT-BAG-004", category: "Accessories", gender: "Accessories", status: "Out of stock", image: "/mock-running-bag.png", colors: [RED],
     sizes: [{ size: "One Size", width: "", length: "", stock: { Red: 0 }, sold: 95 }] },
 ];
 

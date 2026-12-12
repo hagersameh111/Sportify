@@ -5,7 +5,7 @@ export const events = [
 ];
 export const stats = [
   { label: "Total Events", value: 3, sub: "2 upcoming", icon: "CalendarDays", tone: "bg-subtle text-primary" },
-  { label: "Total Members", value: 5, sub: "3 active", icon: "Users", tone: "bg-danger-soft text-danger" },
+  { label: "Total Teams", value: 5, sub: "3 active", icon: "Users", tone: "bg-danger-soft text-danger" },
   { label: "Products", value: 4, sub: "1 out of stock", icon: "ShoppingBag", tone: "bg-warning-soft text-warning" },
   { label: "Training Capacity", value: 90, sub: "4 weekly sessions", icon: "BarChart3", tone: "bg-success-soft text-success" },
 ];

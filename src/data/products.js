@@ -1,4 +1,8 @@
 
+const shirtImage = "/mock-running-shirt.png";
+const longSleeveImage = "/mock-running-long-sleeve.png";
+const singletImage = "/mock-running-singlet.png";
+
 export const products = [
   {
     id: 1,
@@ -9,8 +13,7 @@ export const products = [
     price: 200,
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
     colors: ["#5C47E8", "#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85",
+    image: shirtImage,
     featured: true,
     description: "Lightweight, breathable running T-shirt for everyday training.",
   },
@@ -23,8 +26,7 @@ export const products = [
     price: 200,
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["#5C47E8", "#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=85",
+    image: longSleeveImage,
     featured: true,
     description: "Comfortable long-sleeve sportswear for cooler training days.",
   },
@@ -37,8 +39,7 @@ export const products = [
     price: 200,
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: ["#5C47E8", "#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1506629905607-d9c297d7e9f2?auto=format&fit=crop&w=800&q=85",
+    image: singletImage,
     featured: true,
     description: "A lightweight sleeveless top for running and gym workouts.",
   },
@@ -51,8 +52,7 @@ export const products = [
     price: 250,
     sizes: ["S", "M", "L", "XL"],
     colors: ["#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=85",
+    image: shirtImage,
     featured: false,
     description: "A versatile training tee designed for daily movement.",
   },
@@ -65,8 +65,7 @@ export const products = [
     price: 220,
     sizes: ["XS", "S", "M", "L"],
     colors: ["#5C47E8", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85",
+    image: singletImage,
     featured: false,
     description: "A comfortable athletic top for running and active days.",
   },
@@ -79,8 +78,7 @@ export const products = [
     price: 180,
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
     colors: ["#222062", "#5C47E8"],
-    image:
-      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=800&q=85",
+    image: shirtImage,
     featured: false,
     description: "An everyday essential with a relaxed athletic fit.",
   },
@@ -93,8 +91,7 @@ export const products = [
     price: 280,
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["#E12427", "#222062"],
-    image:
-      "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=800&q=85",
+    image: shirtImage,
     featured: false,
     description: "A club-inspired shirt for training sessions and events.",
   },
@@ -107,8 +104,7 @@ export const products = [
     price: 240,
     sizes: ["XS", "S", "M", "L"],
     colors: ["#5C47E8", "#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1566206091558-7f218b696731?auto=format&fit=crop&w=800&q=85",
+    image: singletImage,
     featured: false,
     description: "Lightweight sportswear designed for comfortable movement.",
   },
@@ -121,8 +117,7 @@ export const products = [
     price: 200,
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: ["#222062", "#E12427"],
-    image:
-      "https://images.unsplash.com/photo-1571945153237-4929e783af4a?auto=format&fit=crop&w=800&q=85",
+    image: shirtImage,
     featured: false,
     description: "A classic club T-shirt for everyday wear.",
   },

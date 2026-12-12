@@ -5,6 +5,10 @@ import Events from "./pages/Events";
 import AddTeamEvent from "./pages/AddTeamEvent";
 import Marketplace from "./pages/Marketplace";
 import ProductForm from "./pages/ProductForm";
+import Gallery from "./pages/Gallery";
+import Teams from "./pages/Teams";
+import TeamForm from "./pages/TeamForm";
+import HomeManagement from "./pages/HomeManagement";
 import ComingSoon from "./pages/ComingSoon";
 import EventSubmission from "./pages/EventSubmission";
 
@@ -20,6 +24,11 @@ export default function AdminApp() {
         <Route path="marketplace" element={<Marketplace />} />
         <Route path="marketplace/new" element={<ProductForm mode="new" />} />
         <Route path="marketplace/:id" element={<ProductForm mode="edit" />} />
+        <Route path="gallery" element={<Gallery />} />
+        <Route path="teams" element={<Teams />} />
+        <Route path="teams/new" element={<TeamForm mode="new" />} />
+        <Route path="teams/:id" element={<TeamForm mode="edit" />} />
+        <Route path="home" element={<HomeManagement />} />
         <Route path="*" element={<ComingSoon />} />
       </Route>
     </Routes>
