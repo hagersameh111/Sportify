@@ -3,8 +3,6 @@ import { Search } from "lucide-react";
 import EventCard from "../../components/EventCard";
 import EventFilters, { useEventFilters } from "../../components/EventFilters";
 import { upcomingEvents } from "../../data/events";
-import Navbar from "../../components/Navbar";
-import Footer from "../../components/Footer";
 
 const categories = [
   { value: "ALL", label: "All" },

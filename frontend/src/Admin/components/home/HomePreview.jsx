@@ -1,4 +1,4 @@
-import { ImageIcon, Menu } from "lucide-react";
+import { ImageIcon } from "lucide-react";
 import { homeSchema } from "../../data/homeSchema";
 import { events as mockEvents } from "../../data/mock";
 import { useTeams } from "../../data/teamsStore";
@@ -29,22 +29,6 @@ function Heading({ c }) {
 }
 
 const Section = ({ className = "", children }) => <section className={`px-5 py-8 ${className}`}>{children}</section>;
-
-function Navbar({ c, layout }) {
-  return (
-    <header className="flex items-center justify-between border-b border-line px-5 py-3">
-      <b className="font-black italic text-primary">{brand.name}</b>
-      {layout !== "mobile" ? (
-        <nav className="flex gap-4 text-[10px] uppercase text-muted">{c.links.map((l, i) => <span key={i} className={i === 0 ? "border-b-2 border-primary font-semibold text-primary" : ""}>{l.label}</span>)}</nav>
-      ) : null}
-      <div className="flex items-center gap-3 text-[10px] font-semibold">
-        {layout !== "mobile" && c.loginLabel && <span>{c.loginLabel}</span>}
-        {c.joinLabel && <span className="rounded-control bg-primary px-3 py-1.5 uppercase text-primary-fg">{c.joinLabel}</span>}
-        {layout === "mobile" && <Menu size={16} />}
-      </div>
-    </header>
-  );
-}
 
 const Hero = ({ c }) => (
   <section className="relative grid h-44 place-items-center overflow-hidden bg-dark px-6 text-center text-dark-fg">
@@ -146,7 +130,7 @@ const Footer = ({ c, layout }) => (
   </footer>
 );
 
-const renderers = { navbar: Navbar, hero: Hero, events: Events, squads: Squads, gallery: Gallery, brands: Brands, cta: Cta, footer: Footer };
+const renderers = { hero: Hero, events: Events, squads: Squads, gallery: Gallery, brands: Brands, cta: Cta, footer: Footer };
 
 /** Renders homepage sections from `sections` ({id:{visible,content}}). `only` shows a single section. Hidden sections are skipped. */
 export default function HomePreview({ sections, only, layout = "desktop" }) {

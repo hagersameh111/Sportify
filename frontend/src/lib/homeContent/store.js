@@ -39,6 +39,7 @@ const patch = (id, p) => commit({ ...state, sections: { ...state.sections, [id]:
 
 export const homeActions = {
   setVisible: (id, visible) => patch(id, { visible }),
+  saveSection: (id, { content, visible }) => patch(id, { content, visible }),
   saveContent: (id, content) => patch(id, { content }),
   reset: (id) => patch(id, { content: structuredClone(defaultHome[id].content), visible: defaultHome[id].visible }),
   resetAll: () => commit(build(null)),

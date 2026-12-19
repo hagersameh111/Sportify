@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Calendar, Gauge, MapPin, Trophy, Users } from "lucide-react";
-import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import JoinTeamModal from "./JoinTeamModal";
 import { teams } from "../../data/teams";

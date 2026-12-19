@@ -24,8 +24,8 @@ export default function HomeManagement() {
 
   const toggle = (s, v) =>
     homeActions.setVisible(s.id, v) ? show(`${s.name} is now ${v ? "visible" : "hidden"} on the homepage.`) : show(STORAGE_FULL, "danger");
-  const save = (s, content) => {
-    if (homeActions.saveContent(s.id, content)) { setEditing(null); show(`${s.name} saved. The homepage is updated.`); return true; }
+  const save = (s, content, visible) => {
+    if (homeActions.saveSection(s.id, { content, visible })) { setEditing(null); show(`${s.name} saved. The homepage is updated.`); return true; }
     show(STORAGE_FULL, "danger"); return false;
   };
   const resetAll = () => {
@@ -58,7 +58,7 @@ export default function HomeManagement() {
 
       {editingSection && (
         <SectionEditor key={editingSection.id} section={editingSection} value={sections[editingSection.id]}
-          onSave={(content) => save(editingSection, content)} onClose={() => setEditing(null)} />
+          onSave={(content, visible) => save(editingSection, content, visible)} onClose={() => setEditing(null)} />
       )}
       {preview && <PreviewModal sections={sections} onClose={() => setPreview(false)} />}
       {confirmReset && (

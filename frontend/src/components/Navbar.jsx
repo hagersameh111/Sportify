@@ -7,8 +7,9 @@ const links = [
   { label: "EVENTS", href: "/events" },
   { label: "TEAMS", href: "/teams" },
   { label: "Find A Game", href: "/games" },
-  { label: "COMMUNITY", href: "/#community" },
+  // { label: "COMMUNITY", href: "/#community" },
   { label: "STORE", href: "/store" },
+  {label: "TOURS", href:"/tours"},
 ];
 
 export default function Navbar() {

@@ -6,10 +6,6 @@ const sec = (content, visible = true) => ({ visible, content });
 const link = (label, url) => ({ label, url });
 
 export const defaultHome = {
-  navbar: sec({
-    links: [link("Home", "/"), link("Events", "/events"), link("Teams", "/teams"), link("Training", "/training"), link("Community", "/community")],
-    loginLabel: "Log In", loginUrl: "/signin", joinLabel: "Join Now", joinUrl: "/signup",
-  }),
   hero: sec({ title: "Discover Teams, Events & Communities Around You", subtitle: "", image: "" }),
   events: sec({
     eyebrow: "Events", title: "Upcoming", highlight: "Events", subtitle: "Challenge yourself in our premier endurance events.",
