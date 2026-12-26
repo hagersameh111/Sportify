@@ -20,3 +20,10 @@ npm-debug.log*
 # Cache
 **/.vite/
 coverage/
+
+/generated/prisma
+/backend/generated/
+/backend/cookies.txt
+
+# Vite output accidentally copied into the public assets directory during builds
+/frontend/public/assets/

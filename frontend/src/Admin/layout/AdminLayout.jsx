@@ -1,6 +1,7 @@
-import { NavLink, Outlet, Link } from "react-router-dom";
-import { LayoutGrid, Home, CalendarDays, ShoppingBag, Image, Users, Search, Bell, Eye } from "lucide-react";
+import { NavLink, Outlet, Link, useNavigate } from "react-router-dom";
+import { LayoutGrid, Home, CalendarDays, ShoppingBag, Image, Users, Search, Bell, Eye, LogOut } from "lucide-react";
 import { brand } from "../config/brand";
+import { adminApi } from "../auth/adminApi";
 
 const nav = [
   { to: "/admin", label: "Dashboard", icon: LayoutGrid, end: true },
@@ -42,7 +43,17 @@ function Sidebar() {
 }
 
 function Topbar() {
+  const navigate = useNavigate();
   const now = new Date();
+
+  async function handleLogout() {
+    try {
+      await adminApi.logout();
+    } finally {
+      navigate("/admin/login", { replace: true });
+    }
+  }
+
   return (
     <header className="flex items-center justify-between border-b border-line bg-surface px-8 py-4">
       <div>
@@ -52,9 +63,12 @@ function Topbar() {
       <div className="flex w-64 items-center gap-2 rounded-control bg-subtle px-3 py-2.5 text-sm text-placeholder">
         <Search size={16} /><input placeholder="Search" className="w-full bg-transparent outline-none placeholder:text-placeholder" />
       </div>
-      <div className="flex items-center gap-6">
+      <div className="flex items-center gap-5">
         <button aria-label="Notifications" className="rounded-control bg-subtle p-2.5 text-primary"><Bell size={16} /></button>
         <Link to="/" className="flex items-center gap-2 text-xs font-semibold text-tertiary"><Eye size={14} /> View Public Site</Link>
+        <button onClick={handleLogout} className="flex items-center gap-2 text-xs font-semibold text-zinc-600 hover:text-red-600" aria-label="Sign out">
+          <LogOut size={15} /> Sign out
+        </button>
       </div>
     </header>
   );

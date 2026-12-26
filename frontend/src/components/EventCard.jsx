@@ -63,7 +63,7 @@ export default function EventCard({ event }) {
           <span className="absolute left-3 top-3 rounded-md bg-white px-2 py-1 text-xs font-bold text-zinc-900">{date.raw}</span>
         )}
         <span className="absolute right-3 top-3 rounded-full bg-zinc-950 px-2.5 py-1 text-xs font-bold text-white">
-          {event.price ? `$${event.price}` : 'Free'}
+          {event.price ? `${event.price} AED` : 'See details'}
         </span>
       </Link>
 
@@ -83,7 +83,7 @@ export default function EventCard({ event }) {
           ) : (
             <span className="rounded-md bg-zinc-100 px-2 py-1 text-xs font-bold text-zinc-600">{category}</span>
           )}
-          <span className="flex items-center gap-1 text-xs text-zinc-500"><Users size={13} />{event.stat}</span>
+          <span className="flex items-center gap-1 text-xs text-zinc-500"><Users size={13} />{event.summary || event.stat}</span>
         </div>
       </div>
     </article>
